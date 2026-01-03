@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header nav,
+a {
+    color: white;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+
+    list-style: none;
+
+    background-color: black;
+}
+
+#navbar div {
+    padding: 14px;
+
+}
+
+#navbar #nav1 {
+    font-size: 20px;
+}
+
+#navbar #nav2 {
+    display: flex;
+    font-size: 20px;
+    column-gap: 16px;
+    align-items: end;
+    margin-right: 20px;
+
+}
+
+#nav2 a {
+
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #00adb5;
+}
+
+.hero {
+    min-height: 80vh;
+    display: grid;
+    place-content: center;
+}
+
+.hero div {
+    background-color: rgb(207, 226, 226);
+    height: 80vh;
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.div h1 {
+    font-size: 50px;
+}
+
+.div span {
+    color: #00adb5;
+}
+
+.div p {
+    font-size: 20px;
+}
+
+.about h1 {
+    text-align: center;
+    margin-top: 46px;
+}
+
+.about div {
+    display: flex;
+    align-items: center;
+    margin: 0 100px;
+    gap: 40px;
+    padding: 20px;
+}
+
+.about img {
+    border-radius: 50%;
+    width: 200px;
+}
+
+.project h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#project {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+    margin: 40px 100px;
+}
+
+#project div {
+    border: 1px solid rgba(239, 235, 235, 0.918);
+    padding: 20px;
+    margin: 20px 100px;
+    box-shadow: 8px 8px 5px black;
+}
+
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    margin: 20px 100px;
+    text-align: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contact div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 20px;
+    justify-content: center;
+    padding: 12px;
+    margin: 0 auto;
+}
+
+#contact input,
+textarea,
+button {
+    padding: 12px;
+    width: 400px;
+    height: 50px;
+}
+
+button {
+    font-size: 20px;
+    background-color: #00adb5;
+    color: white;
+    border: none;
+}
+
+footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
